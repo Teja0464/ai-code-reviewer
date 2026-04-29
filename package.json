@@ -1,0 +1,29 @@
+{
+  "name": "ai-code-reviewer",
+  "version": "1.0.0",
+  "description": "AI-powered GitHub PR code reviewer using Claude",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/test-reviewer.js"
+  },
+  "keywords": [
+    "ai",
+    "code-review",
+    "github-actions",
+    "claude",
+    "anthropic"
+  ],
+  "author": "Sai Krishna Teja Sarvepalli",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@octokit/rest": "^20.1.1"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
